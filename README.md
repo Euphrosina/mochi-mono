@@ -1,23 +1,28 @@
 # Mochi Mono
 
+[![version 1.100](https://img.shields.io/badge/version-1.100-ec78a0?style=flat-square)](../../releases) [![SIL OFL 1.1](https://img.shields.io/badge/license-SIL%20OFL%201.1-52344a?style=flat-square)](OFL.txt) [![NF icons 10,379](https://img.shields.io/badge/NF%20icons-10%2C379-ec78a0?style=flat-square)](NF-BRANCH.md) [![1:2 monospace](https://img.shields.io/badge/pitch-1%3A2-52344a?style=flat-square)](NF-BRANCH.md)
+
 圆润软萌的等宽字体,适合写代码,也适合日常阅读。
 A soft, rounded monospace font for coding and everyday reading: Simplified and Traditional Chinese, English, digits and symbols.
 
 ![banner](images/banner.png)
 
-## 两个版本 Two families
+## 四个版本 Four families
 
 | 字体 Family | 文件 Files | 说明 |
 | --- | --- | --- |
 | **Mochi Mono** | `MochiMono-Regular.otf`, `MochiMono-Bold.otf` | 基础版,无连字 |
 | **Mochi Mono Ligature** | `MochiMonoLigature-Regular.otf`, `MochiMonoLigature-Bold.otf` | 基础版 + 编程连字 + Powerline 符号 + 常用图标 |
+| **Mochi Mono NF** | `MochiMonoNF-Regular.otf`, `MochiMonoNF-Bold.otf` | 完整 NF 图标 + 162 组连字,原格宽 0.5 em |
+| **Mochi Mono NF Wide** | `MochiMonoNF-Wide-Regular.otf`, `MochiMonoNF-Wide-Bold.otf` | 同上,西文格宽放宽到 0.6 em |
 
 ## 特点 Features
 
 - **圆润可爱**:所有笔画端点与转角都做了圆角处理,Regular 和 Bold 两个字重
-- **严格等宽**:英文和数字占 1 格,汉字占 2 格(500 / 1000 单位),终端与编辑器里对齐不跑偏
+- **严格等宽**:英文和数字占 1 格,汉字占 2 格,终端与编辑器里对齐不跑偏;基础版与 NF 版为 500 / 1000 单位,NF Wide 为 600 / 1200 单位
 - **简繁都有**:覆盖 GB2312(简体)与 Big5(繁體)全部汉字,约 1.6 万字
 - **拼音友好**:ā á ǎ à、ü 等拼音字母已对齐到等宽网格
+- **图标齐全**:NF 分支补齐 10,379 个私用区码位,不再是手绘的一小撮
 - **其他字符**:ASCII、Latin-1、常用标点与全角符号、箭头、数学符号、制表符、平假名、片假名、注音符号
 
 ![code](images/code.png)
@@ -49,9 +54,35 @@ A soft, rounded monospace font for coding and everyday reading: Simplified and T
 
 ![icons](images/icons.png)
 
-图标只是手绘的一小部分,**不是完整的 Nerd Fonts 图标库**。需要全部图标的话,可以用 [Nerd Fonts patcher](https://github.com/ryanoasis/nerd-fonts) 给本字体打补丁,或者在编辑器里把 Nerd Font 设为备用字体。
+Ligature 家族的图标只是手绘的一小部分,**不是完整的 Nerd Fonts 图标库**。想要全部图标,现在可以直接用下面的 NF 分支;原来的 Ligature 家族保持不动。
 
 不想要连字的话,在编辑器里关掉连字功能,或者直接使用基础版。
+
+## NF 分支 NF branch
+
+有人反馈说字看着太细,也有人想要完整的 Nerd Fonts 图标。这一版把两件事一起办了,而且**两种格宽都做**,不必二选一。
+
+**图标补齐。** 从一套 OFL 1.1 的 Nerd Fonts 补丁字体里,把私用区整包请进来:10,379 个码位,BMP 私用区 3,499 枚、补充 PUA-A 6,880 枚(靠 cmap format 12 子表才装得下)。Powerline、Devicons、Codicons、Material Design Icons 这些区段都在,不再只有手绘的几十枚。每枚图标恰好一格,汉字两格,中文、假名、注音与图标同坐一列。
+
+**格宽二选一。** NF 保持原来的 0.5 em(1 cell 500 / 2 cell 1000);NF Wide 把西文一格放宽到 0.6 em(1 cell 600 / 2 cell 1200),每个字形在放宽后的格子里重新居中,2:1 的关系一点没动。162 组编程连字按各自格宽重新生成,`calt` / `liga` 照旧,`isFixedPitch = 1` 与 Panose 比例值 9 都在。
+
+![ilL10Oo 样张:0.6 em 宽版,歧义字符、逐字台账、字号阶梯、细节特写与 NF 图标抽样](images/specimen-ilL10Oo-wide.png)
+
+![两版宽度对照:同一副骨架,0.5 与 0.6 的格线由 advance 实算](images/specimen-width-compare.png)
+
+**关于「太细」,说句实话。** NF Wide 改的是格宽,字符左右更宽松、不再挤在一起,**笔画粗细本身没变**;真想要更粗的笔画,请换 Bold 字重。这样写清楚,免得装完发现不是自己想要的那一种「不细」。
+
+**ilL10Oo 样张**三张,都用被展示的那枚字体自己排:
+
+| 图 | 内容 |
+| --- | --- |
+| `specimen-ilL10Oo.png` | NF 0.5 em:歧义七字、逐字码位台账、字号阶梯、段落、细节特写、图标抽样 |
+| `specimen-ilL10Oo-wide.png` | NF Wide 0.6 em,同一套版式 |
+| `specimen-width-compare.png` | 两版并排,格线由 advance 实算 |
+
+`i` 有圆点、`l` 有弯钩、`L` 有横、`1` 有斜旗、`0` 与 `O` 与 `o` 各是各的宽窄和大小,七字放大到 132 逻辑像素时一眼能数清。四边 9% 安全区逐像素核过,墨迹 0 越界;缺字 0。
+
+技术细节、构建方法、验收数字与来源台账写在 [NF-BRANCH.md](NF-BRANCH.md) 和 [NF-NOTICES.md](NF-NOTICES.md)。
 
 ## 下载与安装 Install
 
@@ -60,16 +91,18 @@ A soft, rounded monospace font for coding and everyday reading: Simplified and T
 在编辑器里设置字体名,例如 VS Code:
 
 ```json
-"editor.fontFamily": "'Mochi Mono Ligature', monospace",
+"editor.fontFamily": "'Mochi Mono NF Wide', monospace",
 "editor.fontLigatures": true
 ```
+
+把字体名换成 `'Mochi Mono Ligature'` 或 `'Mochi Mono NF'` 即可切到另外两路。
 
 ## 自己构建 Build
 
 基于 Noto Sans Mono CJK SC,用 [fontTools](https://github.com/fonttools/fonttools) 处理:
 
 ```bash
-pip install fonttools
+pip install fonttools pillow
 
 # 1. 基础版:圆角化
 python3 build/build.py \
@@ -80,9 +113,13 @@ python3 build/build.py \
 # 2. 连字版:在基础版上添加连字、Powerline 和图标
 python3 build/build_ligature.py --src fonts --out fonts
 
-# 3. 预览图(需要 Pillow 和 Playwright)
+# 3. NF 分支:完整图标 + 两种格宽(需一份 OFL 的 Nerd Fonts 补丁字体)
+python3 build/build_nf.py --src fonts --nf /path/to/NerdFont-Patched.ttf --out fonts
+
+# 4. 预览图(需要 Pillow)
 python3 build/preview.py
 python3 build/preview_ligature.py
+python3 build/preview_ilL10Oo.py
 ```
 
 圆角半径可以在 `build/build.py` 的 `PARAMS` 里调整(`r_convex` 外角,`r_concave` 内角)。
@@ -90,11 +127,16 @@ python3 build/preview_ligature.py
 ## 已知限制 Notes
 
 - 没有斜体
-- 只收录了常用字符集,不含生僻字、日文汉字变体和韩文
+- 只收录了常用字符集,不含生僻字、日文汉字变体和韩文;NF 分支补的是图标,不是汉字
 - 圆角是程序统一处理的,没有逐字手工调整,个别字的笔画交界处可能有小瑕疵,欢迎提 issue
 - 连字是程序按规则用线条和字形拼出来的,没有逐个手工调整;`>>=`、`>=>` 这类多个箭头头叠在一起的形状比较紧凑,欢迎反馈
+- NF 图标沿用上游轮廓,没有跟着中文一起做圆角,笔画端头会比方头的中文更利落一点
+- 基础版的 `vert` / `vrt2` 竖排特性没有迁到 NF 分支(字形已重命名),竖排请用基础版
+- NF Wide 只改格宽,不加粗笔画;要更粗请装 Bold
 
 ## 授权 License
 
 基于 [Noto Sans Mono CJK SC](https://github.com/notofonts/noto-cjk)(Copyright 2014-2021 Adobe)修改,
 使用 [SIL Open Font License 1.1](OFL.txt) 发布。
+
+NF 分支另合并了一套 OFL 1.1 的 Nerd Fonts 图标字形,来源、版权行与改动清单见 [NF-NOTICES.md](NF-NOTICES.md)。整份字体仍按 OFL 1.1 发布,许可全文随仓库附带。

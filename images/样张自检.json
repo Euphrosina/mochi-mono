@@ -1,0 +1,68 @@
+{
+  "ambiguous_string": "ilL10Oo",
+  "nf_sample": [
+    "U+E0A0",
+    "U+E0B0",
+    "U+E0B2",
+    "U+E5FF",
+    "U+E725",
+    "U+F002",
+    "U+F005",
+    "U+F00C",
+    "U+F013",
+    "U+F015",
+    "U+F017",
+    "U+F023",
+    "U+F07B",
+    "U+F07C",
+    "U+F0C9",
+    "U+F0E7",
+    "U+F120",
+    "U+F121",
+    "U+F126",
+    "U+F418",
+    "U+F0001",
+    "U+F0010",
+    "U+F0100",
+    "U+F0327"
+  ],
+  "missing_chars": "",
+  "cell_widths": {
+    "NF": 500,
+    "NF Wide": 600
+  },
+  "safe_edges": {
+    "specimen-ilL10Oo.png": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "specimen-ilL10Oo-wide.png": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "specimen-width-compare.png": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "sizes": {
+    "specimen-ilL10Oo.png": [
+      1800,
+      4500
+    ],
+    "specimen-ilL10Oo-wide.png": [
+      1800,
+      4500
+    ],
+    "specimen-width-compare.png": [
+      2400,
+      1800
+    ]
+  }
+}
