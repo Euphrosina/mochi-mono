@@ -1,6 +1,6 @@
 # Mochi Mono
 
-[![version 1.200](https://img.shields.io/badge/version-1.200-ec78a0?style=flat-square)](../../releases) [![SIL OFL 1.1](https://img.shields.io/badge/license-SIL%20OFL%201.1-52344a?style=flat-square)](OFL.txt) [![NF icons 10,379](https://img.shields.io/badge/NF%20icons-10%2C379-ec78a0?style=flat-square)](NF-BRANCH.md) [![dotted zero](https://img.shields.io/badge/dotted%20zero-v1.200-ec78a0?style=flat-square)](DOTTED-ZERO.md) [![1:2 monospace](https://img.shields.io/badge/pitch-1%3A2-52344a?style=flat-square)](NF-BRANCH.md)
+[![version 1.300](https://img.shields.io/badge/version-1.300-ec78a0?style=flat-square)](../../releases) [![SIL OFL 1.1](https://img.shields.io/badge/license-SIL%20OFL%201.1-52344a?style=flat-square)](OFL.txt) [![NF icons 10,379](https://img.shields.io/badge/NF%20icons-10%2C379-ec78a0?style=flat-square)](NF-BRANCH.md) [![dotted zero](https://img.shields.io/badge/dotted%20zero-v1.200-ec78a0?style=flat-square)](DOTTED-ZERO.md) [![italic 7.26°](https://img.shields.io/badge/italic-7.26%C2%B0-ec78a0?style=flat-square)](ITALIC.md) [![12 italic fonts](https://img.shields.io/badge/italic%20fonts-12-52344a?style=flat-square)](ITALIC.md) [![1:2 monospace](https://img.shields.io/badge/pitch-1%3A2-52344a?style=flat-square)](NF-BRANCH.md)
 
 圆润软萌的等宽字体,适合写代码,也适合日常阅读。
 A soft, rounded monospace font for coding and everyday reading: Simplified and Traditional Chinese, English, digits and symbols.
@@ -8,6 +8,8 @@ A soft, rounded monospace font for coding and everyday reading: Simplified and T
 ![banner](images/banner.png)
 
 ## 六个版本 Six families
+
+正体 12 枚如下;每个家族另有 Italic 与 Bold Italic 两枚,见[斜体分支](#斜体分支-italic)。
 
 | 字体 Family | 文件 Files | 说明 |
 | --- | --- | --- |
@@ -25,6 +27,7 @@ A soft, rounded monospace font for coding and everyday reading: Simplified and T
 - **简繁都有**:覆盖 GB2312(简体)与 Big5(繁體)全部汉字,约 1.6 万字
 - **拼音友好**:ā á ǎ à、ü 等拼音字母已对齐到等宽网格
 - **图标齐全**:NF 分支补齐 10,379 个私用区码位,不再是手绘的一小撮
+- **斜体也有**:六个家族各添 Italic 与 Bold Italic,几何右倾 7.26°,步进一格不差
 - **其他字符**:ASCII、Latin-1、常用标点与全角符号、箭头、数学符号、制表符、平假名、片假名、注音符号
 
 ![code](images/code.png)
@@ -102,6 +105,22 @@ Ligature 家族的图标只是手绘的一小部分,**不是完整的 Nerd Fonts
 
 技术细节、验收数字与复现方法写在 [DOTTED-ZERO.md](DOTTED-ZERO.md)。
 
+## 斜体分支 Italic
+
+给六个家族各添一枚 Italic 与一枚 Bold Italic,共 **12 枚**;正体 12 枚一个字节没动。字体菜单里仍归在同一家族下,选 `Italic` 或 `Bold Italic` 即可。
+
+![斜体主样张:直立与右倾对照、代码实景、ilL10Oo、单字放大、六家族与 NF 图标](images/specimen-italic.png)
+
+![改前改后:同一行字,只是整体往右靠了 7.26°](images/specimen-italic-compare.png)
+
+![十二枚斜体:六个家族各两档字重](images/specimen-italic-families.png)
+
+汉字没有真正的 italic 传统,这一支是**几何倾斜(oblique)**:同一组仿射变换 `x' = s·(x + K·y) + dx` 作用到每一枚 CFF 轮廓,`K = 0.16`,按全库最紧的一枚字形定出统一收拢 `s = 0.79576`,有效倾角 **7.26°**;再把每枚字形的墨迹重心放回自己的步进格中央。这样斜过去也不会横向溢出被终端裁掉。
+
+**步进一律不变**:NF 系 500 / 1000,NF Wide 系 600 / 1200;`cmap`、字形名、162 组连字、10,379 枚 NF 图标、GSUB / GPOS 与竖排度量逐项不动。斜体元数据(`name`、`fsSelection`、`macStyle`、`post.italicAngle`、`hhea` caret、bbox、lsb)写齐。12 枚各跑一遍独立验收,抽样 300 枚字形的 bbox 与仿射预期一致、轮廓数一致,原本落在格内的斜体后仍不越格;三张样张四边 9% 安全区墨迹 0 越界、缺字 0。
+
+说句实话:这是 oblique,不是重新设计的意大利体,笔形与圆头都没变;轮廓统一收拢约 20%,斜体看着会比正体略瘦。技术细节与复现方法见 [ITALIC.md](ITALIC.md)。
+
 ## 下载与安装 Install
 
 在 `fonts/` 里下载需要的 `.otf` 文件,双击安装即可。
@@ -113,7 +132,7 @@ Ligature 家族的图标只是手绘的一小部分,**不是完整的 Nerd Fonts
 "editor.fontLigatures": true
 ```
 
-把字体名换成 `'Mochi Mono Ligature'`、`'Mochi Mono NF'` 即可切到另外几路;想要带点的 `0`,用 `'Mochi Mono NF Dot'` 或 `'Mochi Mono NF Wide Dot'`。
+把字体名换成 `'Mochi Mono Ligature'`、`'Mochi Mono NF'` 即可切到另外几路;想要带点的 `0`,用 `'Mochi Mono NF Dot'` 或 `'Mochi Mono NF Wide Dot'`。斜体不用换家族名,在编辑器里选 Italic / Bold Italic 样式即可;部分终端需要在字体设置里单独指定 `Mochi Mono NF Italic`。
 
 ## 自己构建 Build
 
@@ -142,13 +161,17 @@ python3 build/preview_ilL10Oo.py
 # 5. 点零分支:只改 U+0030 一个字形
 python3 build/build_dotted_zero.py --src fonts --out fonts
 python3 build/preview_dotted_zero.py
+
+# 6. 斜体分支:六个家族各两档字重
+python3 build/build_mochi_italic.py --out fonts-italic
+python3 build/preview_italic.py
+python3 build/verify_italic.py
 ```
 
 圆角半径可以在 `build/build.py` 的 `PARAMS` 里调整(`r_convex` 外角,`r_concave` 内角)。
 
 ## 已知限制 Notes
 
-- 没有斜体
 - 只收录了常用字符集,不含生僻字、日文汉字变体和韩文;NF 分支补的是图标,不是汉字
 - 圆角是程序统一处理的,没有逐字手工调整,个别字的笔画交界处可能有小瑕疵,欢迎提 issue
 - 连字是程序按规则用线条和字形拼出来的,没有逐个手工调整;`>>=`、`>=>` 这类多个箭头头叠在一起的形状比较紧凑,欢迎反馈
@@ -156,10 +179,11 @@ python3 build/preview_dotted_zero.py
 - 基础版的 `vert` / `vrt2` 竖排特性没有迁到 NF 分支(字形已重命名),竖排请用基础版
 - NF Wide 只改格宽,不加粗笔画;要更粗请装 Bold
 - 点零只落在 NF 与 NF Wide 两路;基础版与 Ligature 家族的 `0` 仍是原来的样子
+- 斜体是几何倾斜(oblique),不是重新设计的意大利体;轮廓统一收拢约 20%,看着比正体略瘦,换来的是墨迹不越格。没有做可变字体的 `slnt` 轴
 
 ## 授权 License
 
 基于 [Noto Sans Mono CJK SC](https://github.com/notofonts/noto-cjk)(Copyright 2014-2021 Adobe)修改,
 使用 [SIL Open Font License 1.1](OFL.txt) 发布。
 
-NF 分支另合并了一套 OFL 1.1 的 Nerd Fonts 图标字形,来源、版权行与改动清单见 [NF-NOTICES.md](NF-NOTICES.md)。点零分支只改 `U+0030` 一枚字形,不引入新的字形来源,版权行与许可字段原样保留。整份字体仍按 OFL 1.1 发布,许可全文随仓库附带。
+NF 分支另合并了一套 OFL 1.1 的 Nerd Fonts 图标字形,来源、版权行与改动清单见 [NF-NOTICES.md](NF-NOTICES.md)。点零分支只改 `U+0030` 一枚字形,不引入新的字形来源;斜体分支只在既有轮廓上做几何变换,也不引入新的字形来源,版权行与许可字段原样保留。整份字体仍按 OFL 1.1 发布,许可全文随仓库附带。

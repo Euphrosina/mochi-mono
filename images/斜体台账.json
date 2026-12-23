@@ -1,0 +1,350 @@
+{
+  "version": "1.300",
+  "shear": 0.16,
+  "scale": 0.79576,
+  "effective_angle": 7.26,
+  "fonts": [
+    {
+      "file": "MochiMono-Italic.otf",
+      "source": "MochiMono-Regular.otf",
+      "family": "Mochi Mono",
+      "subfamily": "Italic",
+      "shear": 0.16,
+      "scale": 0.79576,
+      "effective_angle": 7.26,
+      "italicAngle": -7.3000030517578125,
+      "codepoints": 16408,
+      "glyphs": 16632,
+      "advance_values": [
+        0,
+        500,
+        1000
+      ],
+      "FontBBox": [
+        -185,
+        -536,
+        961,
+        1307
+      ],
+      "sampled_glyphs": 200,
+      "sampled_overflow": 0,
+      "bbox_mismatch": 0
+    },
+    {
+      "file": "MochiMono-BoldItalic.otf",
+      "source": "MochiMono-Bold.otf",
+      "family": "Mochi Mono",
+      "subfamily": "Bold Italic",
+      "shear": 0.16,
+      "scale": 0.79576,
+      "effective_angle": 7.26,
+      "italicAngle": -7.3000030517578125,
+      "codepoints": 16408,
+      "glyphs": 16632,
+      "advance_values": [
+        0,
+        500,
+        1000
+      ],
+      "FontBBox": [
+        -199,
+        -536,
+        961,
+        1310
+      ],
+      "sampled_glyphs": 200,
+      "sampled_overflow": 0,
+      "bbox_mismatch": 0
+    },
+    {
+      "file": "MochiMonoLigature-Italic.otf",
+      "source": "MochiMonoLigature-Regular.otf",
+      "family": "Mochi Mono Ligature",
+      "subfamily": "Italic",
+      "shear": 0.16,
+      "scale": 0.79576,
+      "effective_angle": 7.26,
+      "italicAngle": -7.3000030517578125,
+      "codepoints": 16452,
+      "glyphs": 16603,
+      "advance_values": [
+        0,
+        500,
+        1000,
+        1500,
+        2000,
+        2500
+      ],
+      "FontBBox": [
+        -91,
+        -536,
+        2226,
+        1307
+      ],
+      "sampled_glyphs": 200,
+      "sampled_overflow": 0,
+      "bbox_mismatch": 0
+    },
+    {
+      "file": "MochiMonoLigature-BoldItalic.otf",
+      "source": "MochiMonoLigature-Bold.otf",
+      "family": "Mochi Mono Ligature",
+      "subfamily": "Bold Italic",
+      "shear": 0.16,
+      "scale": 0.79576,
+      "effective_angle": 7.26,
+      "italicAngle": -7.3000030517578125,
+      "codepoints": 16452,
+      "glyphs": 16603,
+      "advance_values": [
+        0,
+        500,
+        1000,
+        1500,
+        2000,
+        2500
+      ],
+      "FontBBox": [
+        -98,
+        -536,
+        2241,
+        1310
+      ],
+      "sampled_glyphs": 200,
+      "sampled_overflow": 0,
+      "bbox_mismatch": 0
+    },
+    {
+      "file": "MochiMonoNF-Italic.otf",
+      "source": "MochiMonoNF-Regular.otf",
+      "family": "Mochi Mono NF",
+      "subfamily": "Italic",
+      "shear": 0.16,
+      "scale": 0.79576,
+      "effective_angle": 7.26,
+      "italicAngle": -7.3000030517578125,
+      "codepoints": 26787,
+      "glyphs": 26938,
+      "advance_values": [
+        0,
+        500,
+        1000,
+        1500,
+        2000,
+        2500
+      ],
+      "FontBBox": [
+        -210,
+        -536,
+        2226,
+        1307
+      ],
+      "sampled_glyphs": 200,
+      "sampled_overflow": 50,
+      "bbox_mismatch": 0
+    },
+    {
+      "file": "MochiMonoNF-BoldItalic.otf",
+      "source": "MochiMonoNF-Bold.otf",
+      "family": "Mochi Mono NF",
+      "subfamily": "Bold Italic",
+      "shear": 0.16,
+      "scale": 0.79576,
+      "effective_angle": 7.26,
+      "italicAngle": -7.3000030517578125,
+      "codepoints": 26787,
+      "glyphs": 26938,
+      "advance_values": [
+        0,
+        500,
+        1000,
+        1500,
+        2000,
+        2500
+      ],
+      "FontBBox": [
+        -210,
+        -536,
+        2241,
+        1310
+      ],
+      "sampled_glyphs": 200,
+      "sampled_overflow": 50,
+      "bbox_mismatch": 0
+    },
+    {
+      "file": "MochiMonoNF-Wide-Italic.otf",
+      "source": "MochiMonoNF-Wide-Regular.otf",
+      "family": "Mochi Mono NF Wide",
+      "subfamily": "Italic",
+      "shear": 0.16,
+      "scale": 0.79576,
+      "effective_angle": 7.26,
+      "italicAngle": -7.3000030517578125,
+      "codepoints": 26787,
+      "glyphs": 26938,
+      "advance_values": [
+        0,
+        600,
+        1200,
+        1800,
+        2400,
+        3000
+      ],
+      "FontBBox": [
+        -252,
+        -536,
+        2675,
+        1307
+      ],
+      "sampled_glyphs": 200,
+      "sampled_overflow": 55,
+      "bbox_mismatch": 0
+    },
+    {
+      "file": "MochiMonoNF-Wide-BoldItalic.otf",
+      "source": "MochiMonoNF-Wide-Bold.otf",
+      "family": "Mochi Mono NF Wide",
+      "subfamily": "Bold Italic",
+      "shear": 0.16,
+      "scale": 0.79576,
+      "effective_angle": 7.26,
+      "italicAngle": -7.3000030517578125,
+      "codepoints": 26787,
+      "glyphs": 26938,
+      "advance_values": [
+        0,
+        600,
+        1200,
+        1800,
+        2400,
+        3000
+      ],
+      "FontBBox": [
+        -252,
+        -536,
+        2690,
+        1310
+      ],
+      "sampled_glyphs": 200,
+      "sampled_overflow": 55,
+      "bbox_mismatch": 0
+    },
+    {
+      "file": "MochiMonoNF-Dot-Italic.otf",
+      "source": "MochiMonoNF-Dot-Regular.otf",
+      "family": "Mochi Mono NF Dot",
+      "subfamily": "Italic",
+      "shear": 0.16,
+      "scale": 0.79576,
+      "effective_angle": 7.26,
+      "italicAngle": -7.3000030517578125,
+      "codepoints": 26787,
+      "glyphs": 26938,
+      "advance_values": [
+        0,
+        500,
+        1000,
+        1500,
+        2000,
+        2500
+      ],
+      "FontBBox": [
+        -210,
+        -536,
+        2226,
+        1307
+      ],
+      "sampled_glyphs": 200,
+      "sampled_overflow": 50,
+      "bbox_mismatch": 0
+    },
+    {
+      "file": "MochiMonoNF-Dot-BoldItalic.otf",
+      "source": "MochiMonoNF-Dot-Bold.otf",
+      "family": "Mochi Mono NF Dot",
+      "subfamily": "Bold Italic",
+      "shear": 0.16,
+      "scale": 0.79576,
+      "effective_angle": 7.26,
+      "italicAngle": -7.3000030517578125,
+      "codepoints": 26787,
+      "glyphs": 26938,
+      "advance_values": [
+        0,
+        500,
+        1000,
+        1500,
+        2000,
+        2500
+      ],
+      "FontBBox": [
+        -210,
+        -536,
+        2241,
+        1310
+      ],
+      "sampled_glyphs": 200,
+      "sampled_overflow": 50,
+      "bbox_mismatch": 0
+    },
+    {
+      "file": "MochiMonoNF-Wide-Dot-Italic.otf",
+      "source": "MochiMonoNF-Wide-Dot-Regular.otf",
+      "family": "Mochi Mono NF Wide Dot",
+      "subfamily": "Italic",
+      "shear": 0.16,
+      "scale": 0.79576,
+      "effective_angle": 7.26,
+      "italicAngle": -7.3000030517578125,
+      "codepoints": 26787,
+      "glyphs": 26938,
+      "advance_values": [
+        0,
+        600,
+        1200,
+        1800,
+        2400,
+        3000
+      ],
+      "FontBBox": [
+        -252,
+        -536,
+        2675,
+        1307
+      ],
+      "sampled_glyphs": 200,
+      "sampled_overflow": 55,
+      "bbox_mismatch": 0
+    },
+    {
+      "file": "MochiMonoNF-Wide-Dot-BoldItalic.otf",
+      "source": "MochiMonoNF-Wide-Dot-Bold.otf",
+      "family": "Mochi Mono NF Wide Dot",
+      "subfamily": "Bold Italic",
+      "shear": 0.16,
+      "scale": 0.79576,
+      "effective_angle": 7.26,
+      "italicAngle": -7.3000030517578125,
+      "codepoints": 26787,
+      "glyphs": 26938,
+      "advance_values": [
+        0,
+        600,
+        1200,
+        1800,
+        2400,
+        3000
+      ],
+      "FontBBox": [
+        -252,
+        -536,
+        2690,
+        1310
+      ],
+      "sampled_glyphs": 200,
+      "sampled_overflow": 55,
+      "bbox_mismatch": 0
+    }
+  ]
+}

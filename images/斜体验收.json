@@ -1,0 +1,1158 @@
+{
+  "version": "1.300",
+  "shear": 0.16,
+  "scale": 0.79576,
+  "effective_angle": 7.26,
+  "fonts": {
+    "MochiMono-Italic.otf": {
+      "source": "MochiMono-Regular.otf",
+      "codepoints": 16408,
+      "glyphs": 16632,
+      "advances": [
+        0,
+        500,
+        1000
+      ],
+      "italicAngle": -7.3000030517578125,
+      "fsSelection": "0x1",
+      "macStyle": "0x2",
+      "caretSlopeRun": 127,
+      "FontBBox": [
+        -185,
+        -536,
+        961,
+        1307
+      ]
+    },
+    "MochiMono-BoldItalic.otf": {
+      "source": "MochiMono-Bold.otf",
+      "codepoints": 16408,
+      "glyphs": 16632,
+      "advances": [
+        0,
+        500,
+        1000
+      ],
+      "italicAngle": -7.3000030517578125,
+      "fsSelection": "0x21",
+      "macStyle": "0x3",
+      "caretSlopeRun": 127,
+      "FontBBox": [
+        -199,
+        -536,
+        961,
+        1310
+      ]
+    },
+    "MochiMonoLigature-Italic.otf": {
+      "source": "MochiMonoLigature-Regular.otf",
+      "codepoints": 16452,
+      "glyphs": 16603,
+      "advances": [
+        0,
+        500,
+        1000,
+        1500,
+        2000,
+        2500
+      ],
+      "italicAngle": -7.3000030517578125,
+      "fsSelection": "0x1",
+      "macStyle": "0x2",
+      "caretSlopeRun": 127,
+      "FontBBox": [
+        -91,
+        -536,
+        2226,
+        1307
+      ]
+    },
+    "MochiMonoLigature-BoldItalic.otf": {
+      "source": "MochiMonoLigature-Bold.otf",
+      "codepoints": 16452,
+      "glyphs": 16603,
+      "advances": [
+        0,
+        500,
+        1000,
+        1500,
+        2000,
+        2500
+      ],
+      "italicAngle": -7.3000030517578125,
+      "fsSelection": "0x21",
+      "macStyle": "0x3",
+      "caretSlopeRun": 127,
+      "FontBBox": [
+        -98,
+        -536,
+        2241,
+        1310
+      ]
+    },
+    "MochiMonoNF-Italic.otf": {
+      "source": "MochiMonoNF-Regular.otf",
+      "codepoints": 26787,
+      "glyphs": 26938,
+      "advances": [
+        0,
+        500,
+        1000,
+        1500,
+        2000,
+        2500
+      ],
+      "italicAngle": -7.3000030517578125,
+      "fsSelection": "0x1",
+      "macStyle": "0x2",
+      "caretSlopeRun": 127,
+      "FontBBox": [
+        -210,
+        -536,
+        2226,
+        1307
+      ]
+    },
+    "MochiMonoNF-BoldItalic.otf": {
+      "source": "MochiMonoNF-Bold.otf",
+      "codepoints": 26787,
+      "glyphs": 26938,
+      "advances": [
+        0,
+        500,
+        1000,
+        1500,
+        2000,
+        2500
+      ],
+      "italicAngle": -7.3000030517578125,
+      "fsSelection": "0x21",
+      "macStyle": "0x3",
+      "caretSlopeRun": 127,
+      "FontBBox": [
+        -210,
+        -536,
+        2241,
+        1310
+      ]
+    },
+    "MochiMonoNF-Wide-Italic.otf": {
+      "source": "MochiMonoNF-Wide-Regular.otf",
+      "codepoints": 26787,
+      "glyphs": 26938,
+      "advances": [
+        0,
+        600,
+        1200,
+        1800,
+        2400,
+        3000
+      ],
+      "italicAngle": -7.3000030517578125,
+      "fsSelection": "0x1",
+      "macStyle": "0x2",
+      "caretSlopeRun": 127,
+      "FontBBox": [
+        -252,
+        -536,
+        2675,
+        1307
+      ]
+    },
+    "MochiMonoNF-Wide-BoldItalic.otf": {
+      "source": "MochiMonoNF-Wide-Bold.otf",
+      "codepoints": 26787,
+      "glyphs": 26938,
+      "advances": [
+        0,
+        600,
+        1200,
+        1800,
+        2400,
+        3000
+      ],
+      "italicAngle": -7.3000030517578125,
+      "fsSelection": "0x21",
+      "macStyle": "0x3",
+      "caretSlopeRun": 127,
+      "FontBBox": [
+        -252,
+        -536,
+        2690,
+        1310
+      ]
+    },
+    "MochiMonoNF-Dot-Italic.otf": {
+      "source": "MochiMonoNF-Dot-Regular.otf",
+      "codepoints": 26787,
+      "glyphs": 26938,
+      "advances": [
+        0,
+        500,
+        1000,
+        1500,
+        2000,
+        2500
+      ],
+      "italicAngle": -7.3000030517578125,
+      "fsSelection": "0x1",
+      "macStyle": "0x2",
+      "caretSlopeRun": 127,
+      "FontBBox": [
+        -210,
+        -536,
+        2226,
+        1307
+      ]
+    },
+    "MochiMonoNF-Dot-BoldItalic.otf": {
+      "source": "MochiMonoNF-Dot-Bold.otf",
+      "codepoints": 26787,
+      "glyphs": 26938,
+      "advances": [
+        0,
+        500,
+        1000,
+        1500,
+        2000,
+        2500
+      ],
+      "italicAngle": -7.3000030517578125,
+      "fsSelection": "0x21",
+      "macStyle": "0x3",
+      "caretSlopeRun": 127,
+      "FontBBox": [
+        -210,
+        -536,
+        2241,
+        1310
+      ]
+    },
+    "MochiMonoNF-Wide-Dot-Italic.otf": {
+      "source": "MochiMonoNF-Wide-Dot-Regular.otf",
+      "codepoints": 26787,
+      "glyphs": 26938,
+      "advances": [
+        0,
+        600,
+        1200,
+        1800,
+        2400,
+        3000
+      ],
+      "italicAngle": -7.3000030517578125,
+      "fsSelection": "0x1",
+      "macStyle": "0x2",
+      "caretSlopeRun": 127,
+      "FontBBox": [
+        -252,
+        -536,
+        2675,
+        1307
+      ]
+    },
+    "MochiMonoNF-Wide-Dot-BoldItalic.otf": {
+      "source": "MochiMonoNF-Wide-Dot-Bold.otf",
+      "codepoints": 26787,
+      "glyphs": 26938,
+      "advances": [
+        0,
+        600,
+        1200,
+        1800,
+        2400,
+        3000
+      ],
+      "italicAngle": -7.3000030517578125,
+      "fsSelection": "0x21",
+      "macStyle": "0x3",
+      "caretSlopeRun": 127,
+      "FontBBox": [
+        -252,
+        -536,
+        2690,
+        1310
+      ]
+    }
+  },
+  "checks": [
+    {
+      "check": "MochiMono-Italic cmap 逐码位一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-Italic 字形名与数量一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-Italic 全部步进一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-Italic GSUB 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-Italic GPOS 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-Italic BASE 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-Italic VORG 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-Italic vhea 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-Italic vmtx 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-Italic OS/2 fsSelection 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-Italic head.macStyle 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-Italic post.italicAngle",
+      "pass": true,
+      "detail": -7.3000030517578125
+    },
+    {
+      "check": "MochiMono-Italic hhea caret",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-Italic name 家族与样式",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-Italic 抽样 300 枚 bbox 与仿射预期一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMono-Italic 抽样 300 枚轮廓数一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMono-Italic 抽样 300 枚 lsb 与新 xMin 一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMono-Italic 原本落在格内的抽样字形斜体后仍不越格",
+      "pass": true,
+      "detail": [
+        0,
+        300,
+        0
+      ]
+    },
+    {
+      "check": "MochiMono-BoldItalic cmap 逐码位一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-BoldItalic 字形名与数量一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-BoldItalic 全部步进一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-BoldItalic GSUB 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-BoldItalic GPOS 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-BoldItalic BASE 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-BoldItalic VORG 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-BoldItalic vhea 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-BoldItalic vmtx 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-BoldItalic OS/2 fsSelection 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-BoldItalic head.macStyle 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-BoldItalic post.italicAngle",
+      "pass": true,
+      "detail": -7.3000030517578125
+    },
+    {
+      "check": "MochiMono-BoldItalic hhea caret",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-BoldItalic name 家族与样式",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMono-BoldItalic 抽样 300 枚 bbox 与仿射预期一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMono-BoldItalic 抽样 300 枚轮廓数一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMono-BoldItalic 抽样 300 枚 lsb 与新 xMin 一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMono-BoldItalic 原本落在格内的抽样字形斜体后仍不越格",
+      "pass": true,
+      "detail": [
+        0,
+        300,
+        0
+      ]
+    },
+    {
+      "check": "MochiMonoLigature-Italic cmap 逐码位一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoLigature-Italic 字形名与数量一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoLigature-Italic 全部步进一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoLigature-Italic GSUB 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoLigature-Italic OS/2 fsSelection 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoLigature-Italic head.macStyle 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoLigature-Italic post.italicAngle",
+      "pass": true,
+      "detail": -7.3000030517578125
+    },
+    {
+      "check": "MochiMonoLigature-Italic hhea caret",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoLigature-Italic name 家族与样式",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoLigature-Italic 抽样 300 枚 bbox 与仿射预期一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoLigature-Italic 抽样 300 枚轮廓数一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoLigature-Italic 抽样 300 枚 lsb 与新 xMin 一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoLigature-Italic 原本落在格内的抽样字形斜体后仍不越格",
+      "pass": true,
+      "detail": [
+        0,
+        300,
+        0
+      ]
+    },
+    {
+      "check": "MochiMonoLigature-BoldItalic cmap 逐码位一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoLigature-BoldItalic 字形名与数量一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoLigature-BoldItalic 全部步进一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoLigature-BoldItalic GSUB 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoLigature-BoldItalic OS/2 fsSelection 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoLigature-BoldItalic head.macStyle 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoLigature-BoldItalic post.italicAngle",
+      "pass": true,
+      "detail": -7.3000030517578125
+    },
+    {
+      "check": "MochiMonoLigature-BoldItalic hhea caret",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoLigature-BoldItalic name 家族与样式",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoLigature-BoldItalic 抽样 300 枚 bbox 与仿射预期一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoLigature-BoldItalic 抽样 300 枚轮廓数一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoLigature-BoldItalic 抽样 300 枚 lsb 与新 xMin 一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoLigature-BoldItalic 原本落在格内的抽样字形斜体后仍不越格",
+      "pass": true,
+      "detail": [
+        0,
+        300,
+        0
+      ]
+    },
+    {
+      "check": "MochiMonoNF-Italic cmap 逐码位一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Italic 字形名与数量一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Italic 全部步进一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Italic GSUB 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Italic OS/2 fsSelection 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Italic head.macStyle 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Italic post.italicAngle",
+      "pass": true,
+      "detail": -7.3000030517578125
+    },
+    {
+      "check": "MochiMonoNF-Italic hhea caret",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Italic name 家族与样式",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Italic 抽样 300 枚 bbox 与仿射预期一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Italic 抽样 300 枚轮廓数一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Italic 抽样 300 枚 lsb 与新 xMin 一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Italic 原本落在格内的抽样字形斜体后仍不越格",
+      "pass": true,
+      "detail": [
+        0,
+        201,
+        99
+      ]
+    },
+    {
+      "check": "MochiMonoNF-BoldItalic cmap 逐码位一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-BoldItalic 字形名与数量一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-BoldItalic 全部步进一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-BoldItalic GSUB 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-BoldItalic OS/2 fsSelection 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-BoldItalic head.macStyle 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-BoldItalic post.italicAngle",
+      "pass": true,
+      "detail": -7.3000030517578125
+    },
+    {
+      "check": "MochiMonoNF-BoldItalic hhea caret",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-BoldItalic name 家族与样式",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-BoldItalic 抽样 300 枚 bbox 与仿射预期一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-BoldItalic 抽样 300 枚轮廓数一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-BoldItalic 抽样 300 枚 lsb 与新 xMin 一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-BoldItalic 原本落在格内的抽样字形斜体后仍不越格",
+      "pass": true,
+      "detail": [
+        0,
+        201,
+        99
+      ]
+    },
+    {
+      "check": "MochiMonoNF-Wide-Italic cmap 逐码位一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Italic 字形名与数量一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Italic 全部步进一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Italic GSUB 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Italic OS/2 fsSelection 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Italic head.macStyle 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Italic post.italicAngle",
+      "pass": true,
+      "detail": -7.3000030517578125
+    },
+    {
+      "check": "MochiMonoNF-Wide-Italic hhea caret",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Italic name 家族与样式",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Italic 抽样 300 枚 bbox 与仿射预期一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Wide-Italic 抽样 300 枚轮廓数一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Wide-Italic 抽样 300 枚 lsb 与新 xMin 一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Wide-Italic 原本落在格内的抽样字形斜体后仍不越格",
+      "pass": true,
+      "detail": [
+        0,
+        201,
+        99
+      ]
+    },
+    {
+      "check": "MochiMonoNF-Wide-BoldItalic cmap 逐码位一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-BoldItalic 字形名与数量一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-BoldItalic 全部步进一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-BoldItalic GSUB 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-BoldItalic OS/2 fsSelection 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-BoldItalic head.macStyle 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-BoldItalic post.italicAngle",
+      "pass": true,
+      "detail": -7.3000030517578125
+    },
+    {
+      "check": "MochiMonoNF-Wide-BoldItalic hhea caret",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-BoldItalic name 家族与样式",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-BoldItalic 抽样 300 枚 bbox 与仿射预期一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Wide-BoldItalic 抽样 300 枚轮廓数一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Wide-BoldItalic 抽样 300 枚 lsb 与新 xMin 一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Wide-BoldItalic 原本落在格内的抽样字形斜体后仍不越格",
+      "pass": true,
+      "detail": [
+        0,
+        201,
+        99
+      ]
+    },
+    {
+      "check": "MochiMonoNF-Dot-Italic cmap 逐码位一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Dot-Italic 字形名与数量一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Dot-Italic 全部步进一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Dot-Italic GSUB 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Dot-Italic OS/2 fsSelection 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Dot-Italic head.macStyle 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Dot-Italic post.italicAngle",
+      "pass": true,
+      "detail": -7.3000030517578125
+    },
+    {
+      "check": "MochiMonoNF-Dot-Italic hhea caret",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Dot-Italic name 家族与样式",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Dot-Italic 抽样 300 枚 bbox 与仿射预期一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Dot-Italic 抽样 300 枚轮廓数一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Dot-Italic 抽样 300 枚 lsb 与新 xMin 一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Dot-Italic 原本落在格内的抽样字形斜体后仍不越格",
+      "pass": true,
+      "detail": [
+        0,
+        201,
+        99
+      ]
+    },
+    {
+      "check": "MochiMonoNF-Dot-BoldItalic cmap 逐码位一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Dot-BoldItalic 字形名与数量一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Dot-BoldItalic 全部步进一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Dot-BoldItalic GSUB 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Dot-BoldItalic OS/2 fsSelection 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Dot-BoldItalic head.macStyle 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Dot-BoldItalic post.italicAngle",
+      "pass": true,
+      "detail": -7.3000030517578125
+    },
+    {
+      "check": "MochiMonoNF-Dot-BoldItalic hhea caret",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Dot-BoldItalic name 家族与样式",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Dot-BoldItalic 抽样 300 枚 bbox 与仿射预期一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Dot-BoldItalic 抽样 300 枚轮廓数一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Dot-BoldItalic 抽样 300 枚 lsb 与新 xMin 一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Dot-BoldItalic 原本落在格内的抽样字形斜体后仍不越格",
+      "pass": true,
+      "detail": [
+        0,
+        201,
+        99
+      ]
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-Italic cmap 逐码位一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-Italic 字形名与数量一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-Italic 全部步进一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-Italic GSUB 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-Italic OS/2 fsSelection 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-Italic head.macStyle 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-Italic post.italicAngle",
+      "pass": true,
+      "detail": -7.3000030517578125
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-Italic hhea caret",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-Italic name 家族与样式",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-Italic 抽样 300 枚 bbox 与仿射预期一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-Italic 抽样 300 枚轮廓数一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-Italic 抽样 300 枚 lsb 与新 xMin 一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-Italic 原本落在格内的抽样字形斜体后仍不越格",
+      "pass": true,
+      "detail": [
+        0,
+        201,
+        99
+      ]
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-BoldItalic cmap 逐码位一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-BoldItalic 字形名与数量一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-BoldItalic 全部步进一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-BoldItalic GSUB 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-BoldItalic OS/2 fsSelection 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-BoldItalic head.macStyle 斜体位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-BoldItalic post.italicAngle",
+      "pass": true,
+      "detail": -7.3000030517578125
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-BoldItalic hhea caret",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-BoldItalic name 家族与样式",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-BoldItalic 抽样 300 枚 bbox 与仿射预期一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-BoldItalic 抽样 300 枚轮廓数一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-BoldItalic 抽样 300 枚 lsb 与新 xMin 一致",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "MochiMonoNF-Wide-Dot-BoldItalic 原本落在格内的抽样字形斜体后仍不越格",
+      "pass": true,
+      "detail": [
+        0,
+        201,
+        99
+      ]
+    }
+  ]
+}

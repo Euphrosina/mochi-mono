@@ -1,43 +1,53 @@
 {
   "fonts": [
-    "MochiMonoNF-Dot-Regular.otf",
-    "MochiMonoNF-Dot-Bold.otf",
-    "MochiMonoNF-Wide-Dot-Regular.otf",
-    "MochiMonoNF-Wide-Dot-Bold.otf"
+    "MochiMono-BoldItalic.otf",
+    "MochiMono-Italic.otf",
+    "MochiMonoLigature-BoldItalic.otf",
+    "MochiMonoLigature-Italic.otf",
+    "MochiMonoNF-BoldItalic.otf",
+    "MochiMonoNF-Dot-BoldItalic.otf",
+    "MochiMonoNF-Dot-Italic.otf",
+    "MochiMonoNF-Italic.otf",
+    "MochiMonoNF-Wide-BoldItalic.otf",
+    "MochiMonoNF-Wide-Dot-BoldItalic.otf",
+    "MochiMonoNF-Wide-Dot-Italic.otf",
+    "MochiMonoNF-Wide-Italic.otf"
   ],
   "images": {
-    "specimen-dotted-zero.png": [
-      900,
-      2280
+    "specimen-italic.png": [
+      1800,
+      4800
     ],
-    "specimen-zero-compare.png": [
-      900,
-      1320
+    "specimen-italic-compare.png": [
+      1800,
+      3400
     ],
-    "specimen-ilL10Oo-dot.png": [
-      900,
-      1500
+    "specimen-italic-families.png": [
+      1800,
+      3000
     ]
   },
   "safe_edges": {
-    "specimen-dotted-zero.png": [
+    "specimen-italic.png": [
       0,
       0,
       0,
       0
     ],
-    "specimen-zero-compare.png": [
+    "specimen-italic-compare.png": [
       0,
       0,
       0,
       0
     ],
-    "specimen-ilL10Oo-dot.png": [
+    "specimen-italic-families.png": [
       0,
       0,
       0,
       0
     ]
   },
-  "missing_chars": ""
+  "missing_chars": "",
+  "advance_1cell": 500,
+  "advance_2cell": 1000
 }
