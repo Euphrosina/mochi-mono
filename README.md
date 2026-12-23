@@ -1,13 +1,13 @@
 # Mochi Mono
 
-[![version 1.100](https://img.shields.io/badge/version-1.100-ec78a0?style=flat-square)](../../releases) [![SIL OFL 1.1](https://img.shields.io/badge/license-SIL%20OFL%201.1-52344a?style=flat-square)](OFL.txt) [![NF icons 10,379](https://img.shields.io/badge/NF%20icons-10%2C379-ec78a0?style=flat-square)](NF-BRANCH.md) [![1:2 monospace](https://img.shields.io/badge/pitch-1%3A2-52344a?style=flat-square)](NF-BRANCH.md)
+[![version 1.200](https://img.shields.io/badge/version-1.200-ec78a0?style=flat-square)](../../releases) [![SIL OFL 1.1](https://img.shields.io/badge/license-SIL%20OFL%201.1-52344a?style=flat-square)](OFL.txt) [![NF icons 10,379](https://img.shields.io/badge/NF%20icons-10%2C379-ec78a0?style=flat-square)](NF-BRANCH.md) [![dotted zero](https://img.shields.io/badge/dotted%20zero-v1.200-ec78a0?style=flat-square)](DOTTED-ZERO.md) [![1:2 monospace](https://img.shields.io/badge/pitch-1%3A2-52344a?style=flat-square)](NF-BRANCH.md)
 
 圆润软萌的等宽字体,适合写代码,也适合日常阅读。
 A soft, rounded monospace font for coding and everyday reading: Simplified and Traditional Chinese, English, digits and symbols.
 
 ![banner](images/banner.png)
 
-## 四个版本 Four families
+## 六个版本 Six families
 
 | 字体 Family | 文件 Files | 说明 |
 | --- | --- | --- |
@@ -15,6 +15,8 @@ A soft, rounded monospace font for coding and everyday reading: Simplified and T
 | **Mochi Mono Ligature** | `MochiMonoLigature-Regular.otf`, `MochiMonoLigature-Bold.otf` | 基础版 + 编程连字 + Powerline 符号 + 常用图标 |
 | **Mochi Mono NF** | `MochiMonoNF-Regular.otf`, `MochiMonoNF-Bold.otf` | 完整 NF 图标 + 162 组连字,原格宽 0.5 em |
 | **Mochi Mono NF Wide** | `MochiMonoNF-Wide-Regular.otf`, `MochiMonoNF-Wide-Bold.otf` | 同上,西文格宽放宽到 0.6 em |
+| **Mochi Mono NF Dot** | `MochiMonoNF-Dot-Regular.otf`, `MochiMonoNF-Dot-Bold.otf` | NF 的点零版,数字 0 字腔中央多一点 |
+| **Mochi Mono NF Wide Dot** | `MochiMonoNF-Wide-Dot-Regular.otf`, `MochiMonoNF-Wide-Dot-Bold.otf` | 同上,0.6 em 格宽 |
 
 ## 特点 Features
 
@@ -84,6 +86,22 @@ Ligature 家族的图标只是手绘的一小部分,**不是完整的 Nerd Fonts
 
 技术细节、构建方法、验收数字与来源台账写在 [NF-BRANCH.md](NF-BRANCH.md) 和 [NF-NOTICES.md](NF-NOTICES.md)。
 
+## 点零分支 Dotted zero
+
+有人看 `ilL10Oo` 样张时说,`0` 还是中间加一点比较好,和 `o` 分开。这一支就只办这一件事:在 `U+0030` 的字腔正中补一枚圆点轮廓,其余一字未动。
+
+两枚家族 `Mochi Mono NF Dot` 与 `Mochi Mono NF Wide Dot`,各 Regular / Bold,共四枚。圆点的中心取 `0` 外框的几何中心,半径随字重走(Regular 45.3、Bold 62.1,单位 1/1000 em),不随格宽走;NF Wide 的 `0` 整体平移 50 单位,中心跟着挪,点一样大。
+
+![点零版主样张:0 / O / o 对照、代码实景、点特写、四枚字体与图标抽样](images/specimen-dotted-zero.png)
+
+![改前改后:同一行代码,两版并列](images/specimen-zero-compare.png)
+
+![ilL10Oo 点零版:歧义七字与字号阶梯](images/specimen-ilL10Oo-dot.png)
+
+逐枚核过:26,938 枚字形里只有 `uni0030` 的 charstring 变化,其余 26,937 枚逐枚相同;`cmap`、`GSUB`、`hhea`、`hmtx`、`maxp`、`OS/2`、`post` 七张表逐字节一致;`0` 的 bbox 与 advance 不变,步进仍是 500 / 1000 或 600 / 1200。基础版与 Ligature 家族保持原来的 `0`,没有跟着改。
+
+技术细节、验收数字与复现方法写在 [DOTTED-ZERO.md](DOTTED-ZERO.md)。
+
 ## 下载与安装 Install
 
 在 `fonts/` 里下载需要的 `.otf` 文件,双击安装即可。
@@ -95,7 +113,7 @@ Ligature 家族的图标只是手绘的一小部分,**不是完整的 Nerd Fonts
 "editor.fontLigatures": true
 ```
 
-把字体名换成 `'Mochi Mono Ligature'` 或 `'Mochi Mono NF'` 即可切到另外两路。
+把字体名换成 `'Mochi Mono Ligature'`、`'Mochi Mono NF'` 即可切到另外几路;想要带点的 `0`,用 `'Mochi Mono NF Dot'` 或 `'Mochi Mono NF Wide Dot'`。
 
 ## 自己构建 Build
 
@@ -120,6 +138,10 @@ python3 build/build_nf.py --src fonts --nf /path/to/NerdFont-Patched.ttf --out f
 python3 build/preview.py
 python3 build/preview_ligature.py
 python3 build/preview_ilL10Oo.py
+
+# 5. 点零分支:只改 U+0030 一个字形
+python3 build/build_dotted_zero.py --src fonts --out fonts
+python3 build/preview_dotted_zero.py
 ```
 
 圆角半径可以在 `build/build.py` 的 `PARAMS` 里调整(`r_convex` 外角,`r_concave` 内角)。
@@ -133,10 +155,11 @@ python3 build/preview_ilL10Oo.py
 - NF 图标沿用上游轮廓,没有跟着中文一起做圆角,笔画端头会比方头的中文更利落一点
 - 基础版的 `vert` / `vrt2` 竖排特性没有迁到 NF 分支(字形已重命名),竖排请用基础版
 - NF Wide 只改格宽,不加粗笔画;要更粗请装 Bold
+- 点零只落在 NF 与 NF Wide 两路;基础版与 Ligature 家族的 `0` 仍是原来的样子
 
 ## 授权 License
 
 基于 [Noto Sans Mono CJK SC](https://github.com/notofonts/noto-cjk)(Copyright 2014-2021 Adobe)修改,
 使用 [SIL Open Font License 1.1](OFL.txt) 发布。
 
-NF 分支另合并了一套 OFL 1.1 的 Nerd Fonts 图标字形,来源、版权行与改动清单见 [NF-NOTICES.md](NF-NOTICES.md)。整份字体仍按 OFL 1.1 发布,许可全文随仓库附带。
+NF 分支另合并了一套 OFL 1.1 的 Nerd Fonts 图标字形,来源、版权行与改动清单见 [NF-NOTICES.md](NF-NOTICES.md)。点零分支只改 `U+0030` 一枚字形,不引入新的字形来源,版权行与许可字段原样保留。整份字体仍按 OFL 1.1 发布,许可全文随仓库附带。
