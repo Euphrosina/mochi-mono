@@ -44,8 +44,22 @@ def canvas(w, h, seed=7):
         d.point((x, y), fill=tuple(max(0, min(255, q + v)) for q in BG))
     return im, d
 
+def mochi_face(d, x, y, r=13, outline=PINK):
+    """一枚圆滚滚的小团子脸：描边圆、豆豆眼、小弧嘴、两团腮红。"""
+    d.ellipse((px(x - r), px(y - r), px(x + r), px(y + r)), outline=outline, width=px(2))
+    for ex in (x - r * 0.38, x + r * 0.38):
+        e = r * 0.12
+        d.ellipse((px(ex - e), px(y - r * 0.22 - e), px(ex + e), px(y - r * 0.22 + e)), fill=INK)
+    d.arc((px(x - r * 0.3), px(y + r * 0.08), px(x + r * 0.3), px(y + r * 0.5)),
+          start=10, end=170, fill=INK, width=px(1.5))
+    for sx in (x - r * 0.78, x + r * 0.78):
+        q = r * 0.22
+        d.ellipse((px(sx - q), px(y + r * 0.18), px(sx + q), px(y + r * 0.18 + q)), fill=GRID)
+
+
 def card(d, box, r=24):
     d.rounded_rectangle(tuple(px(v) for v in box), radius=px(r), fill=CARD)
+    mochi_face(d, box[2] - 44, box[1] + 22, 12)
 
 def label(d, x, y, text):
     d.text((px(x), px(y)), text, font=fo(REG, 14), fill=MUTE, anchor='lt')
@@ -66,18 +80,19 @@ def main_specimen():
     L, Rt = W * 0.09, W * 0.91
     y = W * 0.09
     d.text((px(L), px(y)), '斜体 · Italic', font=fo(BOLD, 56), fill=PINK, anchor='lt'); y += 76
-    d.text((px(L), px(y)), '同一副圆润骨架，轻轻往右一靠；等宽还是等宽。',
+    mochi_face(d, Rt - 42, W * 0.09 + 28, 26)
+    d.text((px(L), px(y)), '圆滚滚的团子，轻轻往右一歪；等宽还是等宽。',
            font=fo(REG, 19), fill=INK, anchor='lt'); y += 36
     d.text((px(L), px(y)), 'v1.300  ·  SIL OFL 1.1  ·  12 枚斜体  ·  6 家族 × 2 字重  ·  有效倾角 7.26°  ·  162 组连字',
            font=fo(REG, 13), fill=MUTE, anchor='lt'); y += 40
 
     # 一 · 直立 / 斜体
-    card(d, (L, y, Rt, y + 300)); label(d, L + 20, y + 16, '一 · 直立 / 右倾   upright / oblique')
+    card(d, (L, y, Rt, y + 300)); label(d, L + 20, y + 16, '一 · 团子站好 / 团子歪头   upright / oblique')
     yy = y + 60
     for f, tag in ((BASE, 'upright'), (REG, 'italic')):
         d.text((px(L + 24), px(yy)), tag, font=fo(REG, 13), fill=MUTE, anchor='lt')
-        d.text((px(L + 24), px(yy + 22)), '汀鹭麻糬  春江潮水连海平', font=fo(f, 36), fill=INK, anchor='lt')
-        d.text((px(L + 24), px(yy + 78)), 'const fn = () => 2026;', font=fo(f, 30), fill=INK, anchor='lt')
+        d.text((px(L + 24), px(yy + 22)), '麻糬麻糬  圆滚滚软乎乎', font=fo(f, 36), fill=INK, anchor='lt')
+        d.text((px(L + 24), px(yy + 78)), 'const mochi = () => 2026; // 一口一个', font=fo(f, 30), fill=INK, anchor='lt')
         yy += 122
     y += 320
 
@@ -85,13 +100,13 @@ def main_specimen():
     card(d, (L, y, Rt, y + 330)); label(d, L + 20, y + 16, '二 · 代码实景   code, ligatures on')
     lines = ['const mochi = { soft: true, cell: 500 };',
              'if (x !== 0) return () => x;',
-             '// 中文注释与图标站在同一列',
+             '// 团子注释也站得齐齐的',
              'git status  ·  src/fonts/  ·  v1.300']
     for i, line in enumerate(lines):
         d.text((px(L + 24), px(y + 56 + i * 62)), line,
                font=fo(REG if i % 2 == 0 else BOLD, 26 if i < 2 else 24),
                fill=INK if i < 2 else MUTE, anchor='lt')
-    d.text((px(L + 24), px(y + 294)), '=> 牵成箭，!== 并成三道斜横；格宽一格不差',
+    d.text((px(L + 24), px(y + 294)), '=> 牵成小箭，!== 并成三道斜横；一格都不多占',
            font=fo(REG, 14), fill=PINK, anchor='lt')
     y += 350
 
@@ -99,15 +114,15 @@ def main_specimen():
     card(d, (L, y, Rt, y + 260)); label(d, L + 20, y + 16, '三 · 容易看错的几个   ilL10Oo')
     d.text((px(L + 24), px(y + 60)), 'ilL10Oo', font=fo(BOLD, 76), fill=INK, anchor='lt')
     d.text((px(L + 24), px(y + 160)), 'i  l  L  1  0  O  o', font=fo(REG, 30), fill=INK, anchor='lt')
-    d.text((px(L + 24), px(y + 214)), '斜过去也一样分得清，格线按真实 advance 画',
+    d.text((px(L + 24), px(y + 214)), '歪着头也分得清，格线按真实 advance 画',
            font=fo(REG, 14), fill=MUTE, anchor='lt')
     y += 280
 
     # 四 · 单字放大
-    card(d, (L, y, Rt, y + 280)); label(d, L + 20, y + 16, '四 · 单字放大   round caps, slanted')
-    for i, ch in enumerate('汀鹭楷风'):
+    card(d, (L, y, Rt, y + 280)); label(d, L + 20, y + 16, '四 · 单字放大   四个圆滚滚的字')
+    for i, ch in enumerate('麻糬圆软'):
         d.text((px(L + 28 + i * 175), px(y + 48)), ch, font=fo(REG, 130), fill=INK, anchor='lt')
-    d.text((px(L + 24), px(y + 224)), '横画上斜、竖画右倾；圆头收笔一枚没丢',
+    d.text((px(L + 24), px(y + 224)), '圆头还是圆头，只是整只团子往右歪啦',
            font=fo(REG, 14), fill=MUTE, anchor='lt')
     y += 300
 
@@ -124,16 +139,23 @@ def main_specimen():
     for i, (name, a, bb) in enumerate(fams):
         yy = y + 52 + i * 60
         d.text((px(L + 24), px(yy)), name, font=fo(REG, 13), fill=MUTE, anchor='lt')
-        d.text((px(L + 260), px(yy - 6)), '麻糬 2026', font=fo(IT / a, 26), fill=INK, anchor='lt')
-        d.text((px(L + 520), px(yy - 6)), '麻糬 2026', font=fo(IT / bb, 26), fill=INK, anchor='lt')
+        d.text((px(L + 260), px(yy - 6)), '一口麻糬 2026', font=fo(IT / a, 26), fill=INK, anchor='lt')
+        d.text((px(L + 520), px(yy - 6)), '一口麻糬 2026', font=fo(IT / bb, 26), fill=INK, anchor='lt')
     y += 440
 
     # 六 · NF 图标
-    card(d, (L, y, Rt, y + 150)); label(d, L + 20, y + 16, '六 · NF 图标与连字照旧   icons & ligatures')
+    card(d, (L, y, Rt, y + 150)); label(d, L + 20, y + 16, '六 · 小图标与连字照旧   icons & ligatures')
     for i, cp in enumerate(NF_SAMPLE[:10]):
         d.text((px(L + 26 + i * 72), px(y + 52)), chr(cp),
                font=fo(REG, 30), fill=INK, anchor='lt')
     d.text((px(L + 24), px(y + 106)), '=>  ==>  !==  <->  -->', font=fo(BOLD, 26), fill=PINK, anchor='lt')
+
+    # 页脚：一小串团子，歪着排
+    fy = 2160
+    d.text((px(L), px(fy)), '软乎乎、圆滚滚，歪一点也站得齐  ·  mochi mono italic',
+           font=fo(REG, 16), fill=MUTE, anchor='lt')
+    for i in range(5):
+        mochi_face(d, Rt - 34 - i * 38, fy + 8 + (i % 2) * 5, 10)
 
     p = OUT / 'specimen-italic.png'; im.save(p)
     return p
@@ -145,13 +167,14 @@ def compare_specimen():
     L, Rt = W * 0.09, W * 0.91
     y = W * 0.09
     d.text((px(L), px(y)), '改前 / 改后', font=fo(BOLD, 56), fill=PINK, anchor='lt'); y += 76
-    d.text((px(L), px(y)), '同一行字，只是整体往右靠了 7.26°。', font=fo(REG, 19), fill=INK, anchor='lt'); y += 36
+    mochi_face(d, Rt - 42, W * 0.09 + 28, 26)
+    d.text((px(L), px(y)), '同一只团子，只是往右歪了 7.26°。', font=fo(REG, 19), fill=INK, anchor='lt'); y += 36
     d.text((px(L), px(y)), 'v1.300  ·  原六家族一字未动  ·  新增 12 枚斜体  ·  SIL OFL 1.1',
            font=fo(REG, 13), fill=MUTE, anchor='lt'); y += 40
 
     # 覆盖对照
     card(d, (L, y, Rt, y + 250)); label(d, L + 20, y + 16, '一 · 覆盖对照   coverage')
-    rows = [('原版 Mochi Mono NF', '26,787 码位 / 26,938 字形', '无斜体'),
+    rows = [('原版 Mochi Mono NF', '26,787 码位 / 26,938 字形', '正体 2 枚'),
             ('斜体 Mochi Mono NF Italic', '26,787 码位 / 26,938 字形', '只改轮廓与斜体元数据')]
     for i, (a, bb, c) in enumerate(rows):
         yy = y + 56 + i * 100
@@ -161,24 +184,24 @@ def compare_specimen():
     y += 270
 
     # 两行并排
-    card(d, (L, y, Rt, y + 320)); label(d, L + 20, y + 16, '二 · 同一行字   before / after')
+    card(d, (L, y, Rt, y + 320)); label(d, L + 20, y + 16, '二 · 同一只团子   before / after')
     for i, (f, tag) in enumerate(((BASE, ' upright'), (REG, ' italic'))):
         yy = y + 60 + i * 128
         d.text((px(L + 24), px(yy)), tag, font=fo(REG, 13), fill=MUTE, anchor='lt')
-        d.text((px(L + 24), px(yy + 24)), '春江潮水连海平  ABC 2026', font=fo(f, 34), fill=INK, anchor='lt')
+        d.text((px(L + 24), px(yy + 24)), '圆滚滚软乎乎  ABC 2026', font=fo(f, 34), fill=INK, anchor='lt')
         d.text((px(L + 24), px(yy + 76)), 'const x = 0;  // 麻糬', font=fo(f, 28), fill=INK, anchor='lt')
     y += 340
 
     # 格线尺
     card(d, (L, y, Rt, y + 280)); label(d, L + 20, y + 16, '三 · 格线尺   1 cell 500 / 2 cell 1000')
     x0 = L + 24; cell = 500 / 1000 * 36
-    d.text((px(x0), px(y + 54)), '汀鹭ABC', font=fo(REG, 36), fill=INK, anchor='lt')
+    d.text((px(x0), px(y + 54)), '麻糬ABC', font=fo(REG, 36), fill=INK, anchor='lt')
     for k in range(15):
         xx = x0 + k * cell
         d.line((px(xx), px(y + 120), px(xx), px(y + 146)), fill=GRID, width=px(1))
-    d.text((px(L + 24), px(y + 166)), '中文两格、西文一格；斜体与直立的步进完全相同',
+    d.text((px(L + 24), px(y + 166)), '中文两格、西文一格；歪着头和站直的步进完全相同',
            font=fo(REG, 14), fill=MUTE, anchor='lt')
-    d.text((px(L + 24), px(y + 202)), '轮廓统一收拢 0.7958 倍再居中，墨迹不越出格子',
+    d.text((px(L + 24), px(y + 202)), '轮廓统一收拢 0.7958 倍再居中，团子不滚出格子',
            font=fo(REG, 14), fill=MUTE, anchor='lt')
     y += 300
 
@@ -200,7 +223,8 @@ def family_specimen():
     L, Rt = W * 0.09, W * 0.91
     y = W * 0.09
     d.text((px(L), px(y)), '十二枚斜体', font=fo(BOLD, 56), fill=PINK, anchor='lt'); y += 76
-    d.text((px(L), px(y)), '六个家族各添 Italic 与 Bold Italic，菜单里仍归在同一家族。',
+    mochi_face(d, Rt - 42, W * 0.09 + 28, 26)
+    d.text((px(L), px(y)), '六个家族各添 Italic 与 Bold Italic，菜单里仍归在同一家族，一口一个不重样。',
            font=fo(REG, 19), fill=INK, anchor='lt'); y += 36
     d.text((px(L), px(y)), 'v1.300  ·  head.macStyle / OS2.fsSelection / post.italicAngle / hhea.caret 全部写齐',
            font=fo(REG, 13), fill=MUTE, anchor='lt'); y += 40
@@ -217,8 +241,8 @@ def family_specimen():
         yy = y + i * 190
         card(d, (L, yy, Rt, yy + 170))
         d.text((px(L + 22), px(yy + 16)), name, font=fo(REG, 14), fill=MUTE, anchor='lt')
-        d.text((px(L + 22), px(yy + 44)), 'Italic     fish 麻糬 2026', font=fo(IT / a, 30), fill=INK, anchor='lt')
-        d.text((px(L + 22), px(yy + 96)), 'Bold Italic  fish 麻糬 2026', font=fo(IT / bb, 30), fill=INK, anchor='lt')
+        d.text((px(L + 22), px(yy + 44)), 'Italic     一口麻糬 2026', font=fo(IT / a, 30), fill=INK, anchor='lt')
+        d.text((px(L + 22), px(yy + 96)), 'Bold Italic  一口麻糬 2026', font=fo(IT / bb, 30), fill=INK, anchor='lt')
         d.text((px(L + 22), px(yy + 144)), a + '  /  ' + bb, font=fo(REG, 11), fill=MUTE, anchor='lt')
     y += 6 * 190 + 16
     d.text((px(L), px(y)), '斜体是几何倾斜（oblique），不是重新设计的意大利体；汉字没有真正的 italic 传统。',
@@ -229,7 +253,7 @@ def family_specimen():
 
 def main():
     paths = [main_specimen(), compare_specimen(), family_specimen()]
-    text = '汀鹭麻糬春江潮水连海平const0123456789=>!=='
+    text = '麻糬圆滚滚软乎乎一口一个团子歪头呆萌const0123456789=>!=='
     missing = ''.join(c for c in text if ord(c) not in TTFont(str(REG)).getBestCmap())
     report = {'fonts': [p.name for p in sorted(IT.glob('*.otf'))],
               'images': {p.name: list(Image.open(p).size) for p in paths},
